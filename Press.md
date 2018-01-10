@@ -1,6 +1,6 @@
 Buildbot is often seen and written about across the web.  This is a sampling of the coverage
 
-* [How To Set Up Continuous Integration with Buildbot on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-continuous-integration-with-buildbot-on-ubuntu-16-04) (DigitalOcean writters)
+* [How To Set Up Continuous Integration with Buildbot on Ubuntu 16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-continuous-integration-with-buildbot-on-ubuntu-16-04) (DigitalOcean editors)
  * [Buildbot: Command, Control & Communication (Part 1)](http://corp.dazzit.com/blog/buildbot-command-control-communication-part-1.html) [(Part 2)](http://corp.dazzit.com/blog/buildbot-command-control-communication-part-2.html) (Michael Lenaghan)
  * [Organizing Software Growth and Distributed Development: The Case of Abinit](http://doi.ieeecomputersociety.org/10.1109/MCSE.2011.13) (Yann Pouillon et al.)
  * [CI is hard!](http://jacobian.org/writing/ci-is-hard/) and [Configuration and architecture](http://jacobian.org/writing/configuration-and-architecture/) (Jacob Kaplan-Moss)
