@@ -1,8 +1,17 @@
 # SuccessStories
 
-There are Buildbots installed all over the world. If you've installed one, please add it to this list (or drop dustin at v.igoro.us a note and he'll add it), especially if it is publicly visible. The icons in the following table provide links to both the buildbot's Waterfall status page and each project's home page.
+There are Buildbots installed all over the world. If you've installed one, please add it to this list.
+The icons in the following table provide links to both the buildbot's web UI and each project's home page.
 
-| name | | | comments|
+
+ | ![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) | link to the buildbot's main status page |
+ |-|-|
+ | 🏠 | link to the project's home page |
+
+
+
+
+| name |![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) |🏠| comments|
 |------|-|-|---------|
  | Buildbot | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
  | Python | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://www.python.org/dev/buildbot/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
@@ -81,9 +90,46 @@ There are Buildbots installed all over the world. If you've installed one, pleas
 |  |  |  | *Install a Buildbot today and get your name added here* |
 
 
- | ![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) | link to the buildbot's main status page |
- |-|-|
- | 🏠 | link to the project's home page |
 
 
+## Dead links
 
+Those bots were once up and running, and are not available, we don't know if they still use buildbot, or if they changed URL
+
+| name |![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) |🏠| comments|
+|------|-|-|---------|
+| Monotone | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.monotone.ca/) | [🏠](http://www.monotone.ca/) | The Monotone version control system is using a buildbot to run unit tests. Their buildbot has been extended to handle Monotone's somewhat-unique VC scheme by Nathaniel Smith, and hopefully the patches will be merged into the main release soon. |
+| FTEQW | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://triptohell.info:65533/) | [🏠](http://www.fteqw.com) | crossplatform Quakeworld port with both opengl & directx9 renderers that supports open sourced id tech (quake1, quake2, quake3, hexen2 etc).  Running on Linux, Morphos (PPC), Mac OS X & Windows |
+| GStreamer | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.fluendo.com:8080/) | [🏠](http://gstreamer.freedesktop.org/) | Thomas Vander Stichele at [http://www.fluendo.com/ Fluendo] is using a Buildbot to run multi-distribution tests for their GStreamer-based streaming multimedia framework |
+| Free Geek | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://cvs.freegeek.org/buildbot/) |   | The Free Geek project has a buildbot for the diagnostic tools they use to test donated hardware. |
+| Boost | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.redshift-software.com:9990) | [🏠](http://www.boost.org) | Rene Rivera says that the well-known Boost C++ project is moving all their testing to run under a buildbot, but it does not currently (aug 2005) appear to be online yet. |
+| arkadas | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://mono.ximian.com:8008/) | [🏠](http://www.merqez.com/) | The Mono project has a buildbot running to test the HEAD and release branches of the main project on several architectures. |
+| Logicalware | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://www.logicalware.org/buildbot/) | [🏠](http://www.logicalware.org/) | Kevin Campbell reports that his company is using a buildbot to help them provide commercial support of a product over a large range of architectures. |
+| Xenomai | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://ngiger.dyndns.org/buildbot/) | [🏠](http://www.xenomai.org/) | Niklaus Giger has set up a buildbot for the Xenomai project. |
+| Aqsis | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.aqsis.org:8010/) | [🏠](http://www.aqsis.org) | Paul Gregory has set up a buildbot for the Aqsis rendering project |
+| Enfold Systems | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.enfoldsystems.com/) | [🏠](http://www.enfoldsystems.com/) | Sidnei da Silva reports that his company has a buildbot to test and drive automated builds. One of his workers is installed as a Windows Service (using py2exe). |
+| Cheesecake | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://agilistas.org:8888) | [🏠](http://pycheesecake.org/) | Michal Kwiatkowski reports that the pycheesecake project is using a buildbot to run all their functional and unit tests. This project ranks many python packages according to such quality metrics like pylint scores, percentage of documented methods, and downloadability. |
+| Armagetron Advanced | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://waterfall.davefancella.com/) | [🏠](http://www.armagetronad.net/) | Dave Fancella points us to a Buildbot used to build Mac OS X and Linux images (with windows in the works) for their "Tron clone in 3D", a light-cycles game with advanced AI, network play, and 3-D graphics. |
+| GHC | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://darcs.haskell.org/buildbot/all/) | [🏠](http://www.haskell.org/ghc/) | The Glasgow Haskell Compiler is using a buildbot to test their compiler on multiple platforms and processor architectures. |
+| !OpenOffice | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://termite.services.openoffice.org/buildbot/) | [🏠](http://www.openoffice.org/) | The well-known !OpenOffice suite is using a buildbot for cross-platform testing. They have a [http://wiki.services.openoffice.org/wiki/Buildbot page describing how they use it] and some of their plans for the future. |
+| Jython | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://freya.cs.uiuc.edu:8009/waterfall) | [🏠](http://www.jython.org/) | Jython uses a buildbot to run their tests on the JVM on several platforms and to make nightly builds |
+| OpenSG | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://opensg.vrsource.org/trac/tracbb) | [🏠](http://opensg.vrsource.org/) | The OpenSG project ("a portable scenegraph system to create realtime graphics programs") has managed to get a buildbot waterfall display embedded inside a page of their Trac instance.. very cool. |
+| !OpenPlans | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.openplans.org) | [🏠](http://www.openplans.org) | [http://www.openplans.org The Open Planning] is building tools to connect people online to affect real world change.  They use Buildbot to test their build process of zope+plone customizations and run their tests. |
+| Gentoo Linux | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.gentooext.net) | [🏠](http://www.gentoo.org) | Markus Ullmann runs a third party project contributing to Gentoo Linux by building packages on request on different hardware architectures with help from various users. Buildbot is the core of this project. |
+| NuFW | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.inl.fr) | [🏠](http://nufw.org/) | [http://nufw.org/ NuFW], the authenticating firewall by [http://inl.fr/ INL] runs buildbot on its SVN to perform functional tests on each modification. |
+| sipXecs | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://sipxecs.sipfoundry.org/build) | [🏠](http://www.sipfoundry.org) | Open Source SIP PBX for Linux uses buildbot to run unit tests and perform distribution builds on multiple Linux distributions. |
+| Kusu | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.osgdc.org) | [🏠](http://www.osgdc.org) | Project Kusu is the open source base for the next generation of Platform Open Cluster Stack 5 (OCS). |
+| Tamarin | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://tamarin-builds.mozilla.org/) | [🏠](http://www.mozilla.org/projects/tamarin/) | The Tamarin virtual machine will be used by Mozilla within !SpiderMonkey, the core !JavaScript engine embedded in Firefox¬Æ, and other products based on Mozilla technology. The code will continue to be used by Adobe as part of the !ActionScript‚Ñ¢ Virtual Machine within Adobe¬Æ Flash¬Æ Player. The new AVM2 virtual machine is available in Flash Player 9 |
+| ES4 Reference Implementation | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.ecmascript.org/) | [🏠](http://www.ecmascript.org/) | ECMA-262 Edition 4 is the next-generation version of ECMAScript being developed currently by the ECMA TG1 working group. |
+| darcs | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.darcs.net) | [🏠](http://darcs.net) | darcs is a uniquely flexible revision control tool |
+| Drizzle | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://drizzlebuild.42sql.com) | [🏠](https://launchpad.net/drizzle) | [http://drizzle.wikia.com Drizzle] - A Lightweight SQL Database for Cloud and Web. The Drizzle project is building a database optimized for Cloud and Net applications. It is being designed for massive concurrency on modern multi-cpu/core architecture. The code is originally derived from MySQL. |
+| PyAMF | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.pyamf.org) | [🏠](http://pyamf.org) | [http://pyamf.org PyAMF] provides Action Message Format (AMF) support for Python that is compatible with the Flash Player. It includes integration with Python web frameworks like Django, Pylons, Twisted, and more. |
+| Parrot | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.eigenstate.net:8040/) | [🏠](http://www.parrot.org/) | Parrot is a virtual machine designed to efficiently compile and execute bytecode for dynamic languages. |
+| EDE | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.equinox-project.org/) | [🏠](http://equinox-project.org) | EDE desktop project is running a buildbot to compile EDE and run unit tests on various OS-es and compilers. |
+| Clementine | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://clementine.davidsansome.com/buildbot/) | [🏠](http://code.google.com/p/clementine-player) | Music player based on GStreamer and Amarok 1.4, uses buildbot to run unit tests and create binaries for Windows and Linux. |
+| Songbird | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.songbirdnest.com/buildbot?category=trunk) | [🏠](http://getsongbird.com/) | Take your music with you, share playlists with friends, watch video, find out when favorite bands play your town, and discover new tracks by hot new artists. |
+| Paintown | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://crystalis.cs.utah.edu:8010/waterfall) | [🏠](http://paintown.sf.net/) | Paintown is a 2-d engine for fighting games. If you are looking for a side-scrolling, action packed game like you used to play or if you are looking for an extensible engine to write your own game, look no further. |
+| Reu2 | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://dreamtrack.dnsalias.com:19990/waterfall) | [🏠](http://dreamtrack.dnsalias.com/fossils/reu2.cgi) | Reu2 is a crossplatform C++ library of reusable utility modules, built over Boost>=1.38. Workers: Ubuntu Lucid 32-bit, Win7 64-bit |
+| OpenERP | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://test.openobject.com:8010/) | [🏠](http://www.openerp.com/) | OpenERP produces open source business applications: Enterprise Management made Easy and Powerful |
+| NA61/SHINE | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://dory.ung.si:8010/) | [🏠](https://na61.web.cern.ch/na61/xc/index.html) | NA61/SHINE is a high-energy physics experiment at [http://www.cern.ch CERN].  We use buildbot to test the data analysis software. |
+| Yocto Project | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://autobuilder.yoctoproject.org:8010/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
