@@ -11,7 +11,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 
 
 
-| name |![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) |🏠| comments|
+| name | UI |🏠| comments|
 |------|-|-|---------|
  | Buildbot | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
  | Python | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://www.python.org/dev/buildbot/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
@@ -96,7 +96,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 
 Those bots were once up and running, and are not available, we don't know if they still use buildbot, or if they changed URL
 
-| name |![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) |🏠| comments|
+| name | UI  |🏠| comments|
 |------|-|-|---------|
 | Monotone | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.monotone.ca/) | [🏠](http://www.monotone.ca/) | The Monotone version control system is using a buildbot to run unit tests. Their buildbot has been extended to handle Monotone's somewhat-unique VC scheme by Nathaniel Smith, and hopefully the patches will be merged into the main release soon. |
 | FTEQW | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://triptohell.info:65533/) | [🏠](http://www.fteqw.com) | crossplatform Quakeworld port with both opengl & directx9 renderers that supports open sourced id tech (quake1, quake2, quake3, hexen2 etc).  Running on Linux, Morphos (PPC), Mac OS X & Windows |
