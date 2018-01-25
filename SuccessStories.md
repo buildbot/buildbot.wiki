@@ -4,16 +4,19 @@ There are Buildbots installed all over the world. If you've installed one, pleas
 The icons in the following table provide links to both the buildbot's web UI and each project's home page.
 
 
- | ![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4) | link to the buildbot's main status page |
+ | | |
  |-|-|
+ | ![BB9] | link to the buildbot >0.9 main web page  |
+ | ![BB8] | link to the buildbot <=0.8.13 main status page  |
  | 🏠 | link to the project's home page |
 
-
+[BB9]: https://avatars1.githubusercontent.com/u/13008127?s=20&v=4
+[BB8]: http://trac.buildbot.net/favicon.ico
 
 
 | name | UI |🏠| comments|
 |------|-|-|---------|
- | Buildbot | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
+ | Buildbot | [![BB9]](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
  | Python | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://www.python.org/dev/buildbot/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
  | WebKit | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://build.webkit.org/) | [🏠](http://webkit.org/) | WebKit is an open source web browser engine that uses buildbot for continuous build and testing.  |
  | Mozilla | [![BB](https://avatars1.githubusercontent.com/u/13008127?s=20&v=4)](http://tests.themasta.com/tinderboxpushlog/) | [🏠](http://www.mozilla.org) | Mozilla uses Buildbot to drive all of it's continuous integration systems for Firefox, Thunderbird, SeaMonkey, and other products. Our Buildbot farm consists of over 700 build and test workers. |
