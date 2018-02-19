@@ -1,6 +1,7 @@
 This is a list of known buildbot plugins for Buildbot 1.0.0 and beyond.
 
 ## Web UI
+[buildbot dbconfig](https://pypi.python.org/pypi/buildbot_dbconfig) This plugin allows www-plugins to store their settings in buildbot's database.
 
 ## Change Sources
 
