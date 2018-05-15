@@ -73,6 +73,7 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Imagination Technologies |   | [🏠](http://www.imgtec.com/) | The Imagination Technologies Kernel team is using buildbot, with an army of 10 workers managing nearly 200 builders, to test numerous MIPS configurations in public and internal Linux kernel git trees. |
  | GNU Debugger (GDB) | [![BB8]](http://gdb-build.sergiodj.net/) | [🏠](https://www.gnu.org/s/gdb/) | GDB is the GNU Project Debugger |
 | GNU Radio | [![BB8]](https://ci.gnuradio.org/buildbot/) | [🏠](https://www.gnuradio.org) | GNU Radio is a digital signal processing framework with focus on Software Defined Radios.
+| Samsung SoC Linux | [![BB9]](http://www.krzk.eu) | [🏠](https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git/)  | Samsung Exynos SoC Linux kernel maintainer (Krzysztof Kozlowski) is using Buildbot for managing builds and boot tests of the Linux on Samsung-based boards |
 |  |  |  | *Install a Buildbot today and get your name added here* |
 
 
