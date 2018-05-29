@@ -85,7 +85,7 @@ Those bots were once up and running, and are not available, we don't know if the
 
 | name | UI  |🏠| comments|
 |------|-|-|---------|
-| Kitware | [![BB9]](https://buildbot.kitware.com/) | [🏠](http://www.kitware.com/) | Kitware uses Buildbot to drive testing and packaging for several of its open source projects including [VTK](http://vtk.org), [ParaView](http://paraview.org), [CMB](http://www.computationalmodelbuilder.org/), [TomViz](http://www.tomviz.org/), and many more. |
+| Kitware | [![BB9]](https://buildbot.kitware.com/) | [🏠](http://www.kitware.com/) | Kitware uses Buildbot to drive testing and packaging for several of its open source projects including [VTK](http://vtk.org), [ParaView](http://paraview.org), [CMB](http://www.computationalmodelbuilder.org/), [TomViz](http://www.tomviz.org/), and many more. (Still used, url now private) |
 | libc11 | [![BB9]](http://build.libc11.org/waterfall) | [🏠](http://libc11.org/) | libc11 is a public domain implementation of the C11 (ISO/IEC 9899:2011) standard library. We use Buildbot to validate cross-platform support, currently maintaining workers for the Linux, FreeBSD, OpenBSD, NetBSD, Solaris, and Mac OS X platforms and the x86 and ARM architectures. |
 | Machinekit | [![BB9]](http://buildbot.dovetail-automata.com/) | [🏠](http://www.machinekit.io/) | The Machinekit Machine Controller:  Move.  Control.  Things. |
 | FiPy | [![BB9]](http://build.cmi.kent.edu:8010/) | [🏠](http://www.ctcms.nist.gov/fipy/) | FiPy is an object oriented, partial differential equation (PDE) solver, written in Python, based on a standard finite volume (FV) approach. |
