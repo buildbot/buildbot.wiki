@@ -72,8 +72,8 @@ The icons in the following table provide links to both the buildbot's web UI and
 | GNU Radio | [![BB9]](https://ci.gnuradio.org/buildbot/) | [🏠](https://www.gnuradio.org) | GNU Radio is a digital signal processing framework with focus on Software Defined Radios.
 | Samsung SoC Linux | [![BB9]](http://www.krzk.eu) | [🏠](https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git/)  | Samsung Exynos SoC Linux kernel maintainer (Krzysztof Kozlowski) is using Buildbot for managing builds and boot tests of the Linux on Samsung-based boards |
 | Yocto Project | [![BB9]](https://autobuilder.yoctoproject.org/typhoon/#/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
+| Flathub | [![BB9]](https://flathub.org/builds/) | [🏠](https://flathub.org/home) | Flathub aims to be the place to get and distribute apps for Linux. It is powered by Flatpak which allows Flathub apps to run on almost any Linux distributions |
 |  |  |  | *Install a Buildbot today and get your name added here* |
-
 
 
 
