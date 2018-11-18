@@ -71,6 +71,7 @@ The icons in the following table provide links to both the buildbot's web UI and
  | GNU Debugger (GDB) | [![BB8]](http://gdb-build.sergiodj.net/) | [🏠](https://www.gnu.org/s/gdb/) | GDB is the GNU Project Debugger |
 | GNU Radio | [![BB8]](https://ci.gnuradio.org/buildbot/) | [🏠](https://www.gnuradio.org) | GNU Radio is a digital signal processing framework with focus on Software Defined Radios.
 | Samsung SoC Linux | [![BB9]](http://www.krzk.eu) | [🏠](https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git/)  | Samsung Exynos SoC Linux kernel maintainer (Krzysztof Kozlowski) is using Buildbot for managing builds and boot tests of the Linux on Samsung-based boards |
+| Yocto Project | [![BB8]](https://autobuilder.yoctoproject.org/typhoon/#/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
 |  |  |  | *Install a Buildbot today and get your name added here* |
 
 
@@ -132,4 +133,3 @@ Those bots were once up and running, and are not available, we don't know if the
 | Reu2 | [![BB8]](http://dreamtrack.dnsalias.com:19990/waterfall) | [🏠](http://dreamtrack.dnsalias.com/fossils/reu2.cgi) | Reu2 is a crossplatform C++ library of reusable utility modules, built over Boost>=1.38. Workers: Ubuntu Lucid 32-bit, Win7 64-bit |
 | OpenERP | [![BB8]](http://test.openobject.com:8010/) | [🏠](http://www.openerp.com/) | OpenERP produces open source business applications: Enterprise Management made Easy and Powerful |
 | NA61/SHINE | [![BB8]](http://dory.ung.si:8010/) | [🏠](https://na61.web.cern.ch/na61/xc/index.html) | NA61/SHINE is a high-energy physics experiment at [http://www.cern.ch CERN].  We use buildbot to test the data analysis software. |
-| Yocto Project | [![BB8]](http://autobuilder.yoctoproject.org:8010/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
