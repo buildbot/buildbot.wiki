@@ -87,6 +87,23 @@ A very similar thing has been implemented in Unity Technologies fork of buildbot
 
 See https://github.com/buildbot/buildbot/issues/4373 for more details
 
+### Transition Web UI Codebase from CoffeeScript to Typescript
+
+There is a large project to switch our UI Codebase to Typescript.
+
+More details are here https://github.com/buildbot/buildbot/issues/3804
+
+This is a huge work not suitable for a single student for GSoC
+
+Buildbot Data Module is the core of Buildbot web UI API.
+
+It has been written during the GSoC 2016. 
+The [API](http://docs.buildbot.net/current/developer/www-data-module.html) is well defined, and it is well suitable for a first step to convert the UI to typescript.
+
+The buildbot data module also has some design issues, which would need to be fixed as part of this conversion.
+
+
+
 ### Other
 
 Buildot is an open source project and as such we invite contributions from any
