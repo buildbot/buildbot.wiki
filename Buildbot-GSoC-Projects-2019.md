@@ -1,0 +1,101 @@
+# Google Summer of Code 2019
+
+[Buildbot](https://buildbot.net) is inviting students to join in Buildbot's development by applying for
+[Google Summer of Code 2019](https://developers.google.com/open-source/gsoc/).
+
+This is the fifth year Buildbot will be seeking to participate, the first year it will candidate under the
+[Python Software Foundation](http://python-gsoc.org/) (PSF) umbrella
+
+## Introduction
+
+[Buildbot](https://buildbot.net) is a continuous integration framework built with python and Twisted.
+Started in 2005, Buildbot is one of the earliest player in continuous integration field.
+
+The codebase is pretty stable, and lots of efforts have been made lately to modernise it using python3 latest features.
+
+Buildbot also has a UI written in coffeescript and angularJS.
+Some of our ideas are about modernising this as well.
+ 
+See our [documentation](https://docs.buildbot.net/latest) for more details. 
+
+The [developer quicktarts](https://docs.buildbot.net/current/developer/quickstart.html)
+describes how to setup your environment for developping with python or javascript.
+
+Our [issues](https://github.com/buildbot/buildbot/issues) are also on github, which
+include bug reports and 'wishlist' items and enhancement plans and ideas.
+
+If you are interested in participating in GSoC as a student, the best
+approach is to become an active and engaged contributor to the project
+right away. 
+You should take a look at some of the [existing issues](https://github.com/buildbot/buildbot/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) on GitHub and
+see if there are any you think you might be able to take a crack at.
+
+Try submitting a pull request for something and start getting the hang
+of the process and interacting with the Buildbot code base and
+[development community](https://github.com/orgs/buildbot/people).
+
+## Guidelines and Prerequisites
+
+Students should start by reading the
+[guidelines](https://wiki.python.org/moin/SummerOfCode/Expectations) for
+participation. Google also provides guidelines to
+[help with writing a proposal](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/)
+as part of their
+[GSoC Student Guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/).
+It is a good idea to start on your proposal early, post a draft to the
+[pysal chat room](https://gitter.im/pysal/pysal)
+and iterate based on the feedback you receive. This will not only improve
+the quality of your proposal, but also help you find a suitable mentor.
+
+Please note that as a sub-organization of the PSF (and active members of the Python community), we ask that all mentors and students working with Buildbot abide by the
+[Python Community Code of Conduct](https://www.python.org/psf/codeofconduct/).
+
+## Project Ideas
+
+Below are a listing of possible projects that students might consider.
+We also encourage students to propose their own projects, though several
+of the following topics are relatively high on our priority list.
+Our priority list is flexible, and it is important that the topic
+matches the interest and background of the student.
+
+When considering the following projects, don't be put off by the knowledge
+prerequisites -- you don't need to be an expert, and there is some scope for
+research and learning within the GSoC period. However, familiarity with and
+interest in the subject area and involved technologies will be helpful!
+
+
+
+### Other
+
+Buildot is an open source project and as such we invite contributions from any
+interested developer. If you have an idea for an enhancement for Buildbot please
+contact one of the [developers](http://buildbot.net/contact.html) to
+discuss the possibilities for the project in GSOC19.
+
+Probably the preferred way is [IRC](http://webchat.freenode.net/?channels=%23buildbot).
+
+- Choose a proper nickname, so that we remember you.
+- Don't ask and leave. People are not always looking at their laptops, so please allow a few hours to have an answer.
+
+
+
+## Timeline
+
+- January 15-Feb 4- sub-organization applications due into PSF
+- February 26 - organizations announced
+- February 27-March 20 students discuss applications with mentoring organizations
+- March 25 - April 9th Student application period
+- May 6 Accepted student proposals announced
+- May 6 - May 27 community bonding
+- May 27 - Aug 26 coding
+- August September 3 results announced
+
+Source: https://developers.google.com/open-source/gsoc/timeline
+
+## Student Application Template
+
+Python Software Foundation's student [application template](https://wiki.python.org/moin/SummerOfCode/ApplicationTemplate2016).
+
+## credits
+
+This idea page is heavily inspired upon [PySal](https://github.com/pysal/pysal/wiki/Google-Summer-of-Code-2019)s
