@@ -70,7 +70,7 @@ Right now communication between master and worker is tightly integrated with pyt
 For those platform it would be usefull to have different work, written for example in C or C++ language. 
 
 
-See #4344 for more details
+See https://github.com/buildbot/buildbot/issues/4344 for more details
 
 ### Subdivide builders into projects
 
@@ -85,7 +85,7 @@ I work with a buildbot instance with several unrelated "projects" with a lot of 
 
 A very similar thing has been implemented in Unity Technologies fork of buildbot called [Katana](https://github.com/Unity-Technologies/katana) from which I gathered inspiration for this feature.
 
-See #4373 for more details
+See https://github.com/buildbot/buildbot/issues/4373 for more details
 
 ### Other
 
