@@ -43,7 +43,7 @@ participation. Google also provides guidelines to
 as part of their
 [GSoC Student Guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/).
 It is a good idea to start on your proposal early, post a draft to the
-[pysal chat room](https://gitter.im/pysal/pysal)
+[buildbot irc room](http://webchat.freenode.net/?channels=%23buildbot)
 and iterate based on the feedback you receive. This will not only improve
 the quality of your proposal, but also help you find a suitable mentor.
 
@@ -64,6 +64,28 @@ research and learning within the GSoC period. However, familiarity with and
 interest in the subject area and involved technologies will be helpful!
 
 
+### Language agnostic protocol for master/worker communication
+
+Right now communication between master and worker is tightly integrated with python making it very hard to implement own worker. Why implement own worker you ask? There are some platforms where deploying python with twisted is very hard (like minix) or python support is virtually non existant (like on nuttx). 
+For those platform it would be usefull to have different work, written for example in C or C++ language. 
+
+
+See #4344 for more details
+
+### Subdivide builders into projects
+
+I work with a buildbot instance with several unrelated "projects" with a lot of builders. Due to the number of builders navigating buildbot is a little complicated. I propose we add a projects feature:
+
+ - there's a list of projects configured in the buildbot config
+ - each builder is assigned a project
+ - in the www UI we add a separate menu item where it's possible to select an active project
+      - let's say just below the Home menu there's `Projects` which expands to the list of projects just like "Builds" expands to a list of menu items.
+ - in the www UI we show only builders and builds that are related to the active project
+ - the web UI shows the name of the active project somewhere
+
+A very similar thing has been implemented in Unity Technologies fork of buildbot called [Katana](https://github.com/Unity-Technologies/katana) from which I gathered inspiration for this feature.
+
+See #4373 for more details
 
 ### Other
 
