@@ -78,7 +78,7 @@ See https://github.com/buildbot/buildbot/issues/4344 for more details
  
 ### Subdivide builders into projects
 
-I work with a buildbot instance with several unrelated "projects" with a lot of builders. Due to the number of builders navigating buildbot is a little complicated. I propose we add a projects feature:
+A lot of buildbot users configure the buildbot instance with several unrelated "projects" with a lot of builders. Due to the number of builders navigating buildbot is a little complicated in these cases and also there's a lot of noise when one is interested in a single project. This could be solved by adding a projects feature:
 
  - there's a list of projects configured in the buildbot config
  - each builder is assigned a project
@@ -133,13 +133,13 @@ Probably the preferred way is [IRC](http://webchat.freenode.net/?channels=%23bui
 
 ## Timeline
 
-- January 15-Feb 4- sub-organization applications due into PSF
+- January 15 - February 4 - sub-organization applications due into PSF
 - February 26 - organizations announced
-- February 27-March 20 students discuss applications with mentoring organizations
+- February 27 - March 20 students discuss applications with mentoring organizations
 - March 25 - April 9th Student application period
-- May 6 Accepted student proposals announced
-- May 6 - May 27 community bonding
-- May 27 - Aug 26 coding
+- May 6 - Accepted student proposals announced
+- May 6 - May 27 - community bonding
+- May 27 - August 26 - coding
 - August September 3 results announced
 
 Source: https://developers.google.com/open-source/gsoc/timeline
