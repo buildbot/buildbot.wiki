@@ -67,11 +67,15 @@ interest in the subject area and involved technologies will be helpful!
 ### Language agnostic protocol for master/worker communication
 
 Right now communication between master and worker is tightly integrated with python making it very hard to implement own worker. Why implement own worker you ask? There are some platforms where deploying python with twisted is very hard (like minix) or python support is virtually non existant (like on nuttx). 
-For those platform it would be usefull to have different work, written for example in C or C++ language. 
+For those platform it would be useful to have different work, written for example in C or C++ language. 
 
 
 See https://github.com/buildbot/buildbot/issues/4344 for more details
 
+- **Skills**: Python, (C/C++ or Go or Rust or..)
+- **Difficulty Level**: Intermediate
+- **Potential Mentors**: @rjarry, @p12tic
+ 
 ### Subdivide builders into projects
 
 I work with a buildbot instance with several unrelated "projects" with a lot of builders. Due to the number of builders navigating buildbot is a little complicated. I propose we add a projects feature:
@@ -84,6 +88,10 @@ I work with a buildbot instance with several unrelated "projects" with a lot of 
  - the web UI shows the name of the active project somewhere
 
 A very similar thing has been implemented in Unity Technologies fork of buildbot called [Katana](https://github.com/Unity-Technologies/katana) from which I gathered inspiration for this feature.
+
+- **Skills**: Python, SQL
+- **Difficulty Level**: Intermediate
+- **Potential Mentors**: @rjarry, @p12tic
 
 See https://github.com/buildbot/buildbot/issues/4373 for more details
 
@@ -101,6 +109,11 @@ It has been written during the GSoC 2016.
 The [API](http://docs.buildbot.net/current/developer/www-data-module.html) is well defined, and it is well suitable for a first step to convert the UI to typescript.
 
 The buildbot data module also has some design issues, which would need to be fixed as part of this conversion.
+
+
+- **Skills**: Javascript, typescript, websocket
+- **Difficulty Level**: Intermediate
+- **Potential Mentors**: @rodrigc, @tardyp
 
 
 
