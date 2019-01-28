@@ -67,14 +67,14 @@ interest in the subject area and involved technologies will be helpful!
 ### Language agnostic protocol for master/worker communication
 
 Right now communication between master and worker is tightly integrated with python making it very hard to implement own worker. Why implement own worker you ask? There are some platforms where deploying python with twisted is very hard (like minix) or python support is virtually non existant (like on nuttx). 
-For those platform it would be useful to have different work, written for example in C or C++ language. 
+For those platform it would be useful to have different work, written for example in the C++ language. 
 
 
 See https://github.com/buildbot/buildbot/issues/4344 for more details
 
-- **Skills**: Python, (C/C++ or Go or Rust or..)
+- **Skills**: Python, C++
 - **Difficulty Level**: Hard
-- **Potential Mentors**: @rjarry, @p12tic
+- **Potential Mentors**: @p12tic, @rjarry 
  
 ### Subdivide builders into projects
 
@@ -89,7 +89,7 @@ I work with a buildbot instance with several unrelated "projects" with a lot of 
 
 A very similar thing has been implemented in Unity Technologies fork of buildbot called [Katana](https://github.com/Unity-Technologies/katana) from which I gathered inspiration for this feature.
 
-- **Skills**: Python, SQL
+- **Skills**: Python, CoffeeScript, SQL
 - **Difficulty Level**: Intermediate
 - **Potential Mentors**: @rjarry, @p12tic
 
