@@ -73,7 +73,7 @@ For those platform it would be useful to have different work, written for exampl
 See https://github.com/buildbot/buildbot/issues/4344 for more details
 
 - **Skills**: Python, C++
-- **Difficulty Level**: Hard
+- **Difficulty Level**: Intermediate
 - **Potential Mentors**: @p12tic, @rjarry 
  
 ### Subdivide builders into projects
