@@ -26,11 +26,11 @@ It was not found a way to impact Buildbot product own security through this vuln
 
 - HTTP response splitting and cache poisoning (browser or proxy) are also typical impact of this vulnerability class, but might be impractical to exploit.
 
-# version vulnerable
+# Versions vulnerable
 
 Buildbot 0.9.0 to 1.8.0 (included)
 
-# fixed versions
+# Fixed versions
 
 Buildbot 2.0.0 and 1.8.1
 
