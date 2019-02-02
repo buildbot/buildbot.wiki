@@ -46,5 +46,5 @@ Or install version 2.0.0 or 1.8.1
 
 # Credits
 
-* Thanks to [mik317](https://hackerone.com/mik317) for finding an reporting this vulerability responsibly.
+* Thanks to [mik317](https://hackerone.com/mik317) for finding an reporting this vulnerability responsibly.
 * Thanks to [mariadb](https://hackerone.com/mariadb) for forwarding us the report.
