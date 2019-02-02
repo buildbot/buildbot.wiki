@@ -7,6 +7,12 @@
 - CRLF injection 
 - Cross domain cookie injection
 
+# Schedule
+
+- **Reported**: 29 Jan 2019
+- **Fix merged into master**: 01 feb 2019
+- **Fix in a release**: 02 feb 2019
+
 # Description
 
 A CRLF can be injected in Location header of /auth/login and /auth/logout 
