@@ -43,3 +43,8 @@ Patch can be applied:
 https://github.com/buildbot/buildbot/pull/4584/files#diff-a2e7e3ee5f6a1d3cd9c6abf0328c21e0
 
 Or install version 2.0.0 or 1.8.1
+
+# Credits
+
+* Thanks to [mik317](https://hackerone.com/mik317) for finding an reporting this vulerability responsibly.
+* Thanks to [mariadb](https://hackerone.com/mariadb) for forwarding us the report.
