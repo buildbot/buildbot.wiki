@@ -109,6 +109,23 @@ For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/
 
 **Potential Mentors**: Robin Jarry (@rjarry at GitHub), Povilas Kanapickas (@p12tic at GitHub)
 
+### Polish support for multi-master mode
+
+The Buildbot master is bound by the performance of a single core due to being written in Python. This puts a hard upper bound of the size of Buildbot installations which has been hit in large real world setups. The solution for the problem is running Buildbot in multi-master configuration. Unfortunately support for multi-master is currently experimental and there's little validation that it actually works. The goal of the project would be to attempt to run Buildbot in multi-master configuration, document the findings, identify areas where test coverage is missing and write new tests and finally identify problems (if any) in the multi-master support and attempt to fix them.
+
+**Expected outcomes**:
+ - A realistic environment to run Buildbot in multi-master configuration is created, problematic areas are found and documented.
+ - Areas with lack of test coverage are identified and tests written to verify the behavior of Buildbot master.
+ - All bugs found during the project are fixed (stretch goal)
+
+**Skills**: Python, SQL
+
+**Difficulty Level**: Intermediate
+
+**Potential Mentors**: Povilas Kanapickas (@p12tic at GitHub), Pierre Tardy (@tardyp at GitHub), 
+
+&nbsp;
+
 ### Transition Web UI Codebase from CoffeeScript to Typescript
 
 There is a large project to switch our UI Codebase to Typescript.
@@ -125,11 +142,9 @@ The [API](http://docs.buildbot.net/current/developer/www-data-module.html) is we
 The buildbot data module also has some design issues, which would need to be fixed as part of this conversion.
 
 
-- **Skills**: Javascript, typescript, websocket
+- **Skills**: Javascript, Typescript, Websocket
 - **Difficulty Level**: Intermediate
 - **Potential Mentors**: @rodrigc, @tardyp
-
-
 
 ### Other
 
