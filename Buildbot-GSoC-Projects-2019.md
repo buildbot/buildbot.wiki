@@ -63,6 +63,7 @@ prerequisites -- you don't need to be an expert, and there is some scope for
 research and learning within the GSoC period. However, familiarity with and
 interest in the subject area and involved technologies will be helpful!
 
+&nbsp;
 
 ### Add support for running worker on weird platforms
 
@@ -79,32 +80,34 @@ For more details, see [Github issue #4344](https://github.com/buildbot/buildbot/
 **Expected outcomes**:
  - A language-independent protocol that supports the current master-worker communication functionality is designed
  - The protocol is implemented from the master side in Python
- - A new worker implementation in a compiled supporting the protocol is developed
- - The new worker is built and tested on weird platforms (bonus result)
- - Continuous integration is setup to test the new worker on weird platforms (bonus result)
+ - A new worker implementation with less dependencies is developed for the protocol
+ - The new worker is built and tested on weird platforms (stretch goal)
+ - Continuous integration is setup to test the new worker on weird platforms (stretch goal)
 
 **Skills**: Python, C++
+
 **Difficulty Level**: Intermediate to Hard
+
 **Potential Mentors**: Povilas Kanapickas (@p12tic at GitHub), Robin Jarry (@rjarry at GitHub)
  
+&nbsp;
+
 ### Subdivide builders into projects
 
-A lot of buildbot users configure the buildbot instance with several unrelated "projects" with a lot of builders. Due to the number of builders navigating buildbot is a little complicated in these cases and also there's a lot of noise when one is interested in a single project. This could be solved by adding a projects feature:
+A single Buildbot instance is often used to run tests for many unrelated projects. Currently Buildbot lists all builders of all projects in a single page, which makes navigation complicated in instances where multiple projects have many builders. This could be solved by adding a projects feature which would let builders to be assigned to a certain project and then that information would be used to make navigation in the UI more convenient.
 
- - there's a list of projects configured in the buildbot config
- - each builder is assigned a project
- - in the www UI we add a separate menu item where it's possible to select an active project
-      - let's say just below the Home menu there's `Projects` which expands to the list of projects just like "Builds" expands to a list of menu items.
- - in the www UI we show only builders and builds that are related to the active project
- - the web UI shows the name of the active project somewhere
+For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/issues/4373).
 
-A very similar thing has been implemented in Unity Technologies fork of buildbot called [Katana](https://github.com/Unity-Technologies/katana) from which I gathered inspiration for this feature.
+**Expected outcomes**:
+ - Buildbot config allows configuration of a project for each builder and incoming changes are appropriately tagged.
+ - The www UI allows selection of an active project. Doing that would only show builders and builds that are related to the active project.
+ - The www UI allows selection of an active branch for the active project. Doing that would only show the latest builds for each builder (stretch goal).
 
-- **Skills**: Python, CoffeeScript, SQL
-- **Difficulty Level**: Intermediate
-- **Potential Mentors**: @rjarry, @p12tic
+**Skills**: Python, CoffeeScript, SQL
 
-See https://github.com/buildbot/buildbot/issues/4373 for more details
+**Difficulty Level**: Intermediate
+
+**Potential Mentors**: Robin Jarry (@rjarry at GitHub), Povilas Kanapickas (@p12tic at GitHub)
 
 ### Transition Web UI Codebase from CoffeeScript to Typescript
 
