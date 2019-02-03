@@ -50,7 +50,7 @@ the quality of your proposal, but also help you find a suitable mentor.
 Please note that as a sub-organization of the PSF (and active members of the Python community), we ask that all mentors and students working with Buildbot abide by the
 [Python Community Code of Conduct](https://www.python.org/psf/codeofconduct/).
 
-## Project Ideas
+# Project Ideas
 
 Below are a listing of possible projects that students might consider.
 We also encourage students to propose their own projects, though several
