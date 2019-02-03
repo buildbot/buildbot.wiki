@@ -42,7 +42,10 @@ Buildbot 2.0.0 and 1.8.1
 
 # Mitigations and patches
 
-If Buildbot is hosted behind a reverse proxy, one could use request rewriting in order to filter out `%0d` and `%0a` from requests urls.
+If Buildbot is hosted behind a reverse proxy, one could use request rewriting in order to filter out `%0d` and `%0a` from requests urls. For NGINX server, add this at the top of your `server` block:
+```
+if ( $request_uri ~* "%0A|%0D" ) { return 404; }
+```
 
 Patch can be applied:
 
