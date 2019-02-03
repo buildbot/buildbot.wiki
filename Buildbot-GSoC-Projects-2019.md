@@ -64,17 +64,28 @@ research and learning within the GSoC period. However, familiarity with and
 interest in the subject area and involved technologies will be helpful!
 
 
-### Language agnostic protocol for master/worker communication
+### Add support for running worker on weird platforms
 
-Right now communication between master and worker is tightly integrated with python making it very hard to implement own worker. Why implement own worker you ask? There are some platforms where deploying python with twisted is very hard (like minix) or python support is virtually non existant (like on nuttx). 
-For those platform it would be useful to have different work, written for example in the C++ language. 
+Buildbot users often want to run tests on wide variety of platforms.
+Right now communication between master and worker is tightly integrated with Python and thus
+the list of platforms that are supported by Buildbot is limited to what's supported by Python and Twisted.
+Even then, installation of Twisted and its dependencies is complicated on obsolete distributions where the `pip` tool no longer works.
+Ideally, Buildbot worker should not depend on anything and installing it should be as easy as dropping an executable to a device and running it.
 
+To achieve the above, a new, language-independent protocol would need to be designed and an new worker implementation in a language with fewer runtime dependencies would need to be developed. C++ is preferred for the worker due to its ubiquity and mentoring resources.
 
-See https://github.com/buildbot/buildbot/issues/4344 for more details
+For more details, see [Github issue #4344](https://github.com/buildbot/buildbot/issues/4344).
 
-- **Skills**: Python, C++
-- **Difficulty Level**: Intermediate
-- **Potential Mentors**: @p12tic, @rjarry 
+**Expected outcomes**:
+ - A language-independent protocol that supports the current master-worker communication functionality is designed
+ - The protocol is implemented from the master side in Python
+ - A new worker implementation in a compiled supporting the protocol is developed
+ - The new worker is built and tested on weird platforms (bonus result)
+ - Continuous integration is setup to test the new worker on weird platforms (bonus result)
+
+**Skills**: Python, C++
+**Difficulty Level**: Intermediate to Hard
+**Potential Mentors**: Povilas Kanapickas (@p12tic at GitHub), Robin Jarry (@rjarry at GitHub)
  
 ### Subdivide builders into projects
 
