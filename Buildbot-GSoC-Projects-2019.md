@@ -109,6 +109,8 @@ For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/
 
 **Potential Mentors**: Robin Jarry (@rjarry at GitHub), Povilas Kanapickas (@p12tic at GitHub)
 
+&nbsp;
+
 ### Polish support for multi-master mode
 
 The Buildbot master is bound by the performance of a single core due to being written in Python. This puts a hard upper bound of the size of Buildbot installations which has been hit in large real world setups. The solution for the problem is running Buildbot in multi-master configuration. Unfortunately support for multi-master is currently experimental and there's little validation that it actually works. The goal of the project would be to attempt to run Buildbot in multi-master configuration, document the findings, identify areas where test coverage is missing and write new tests and finally identify problems (if any) in the multi-master support and attempt to fix them.
@@ -128,23 +130,25 @@ The Buildbot master is bound by the performance of a single core due to being wr
 
 ### Transition Web UI Codebase from CoffeeScript to Typescript
 
-There is a large project to switch our UI Codebase to Typescript.
-
-More details are here https://github.com/buildbot/buildbot/issues/3804
+There is a large project to switch our UI Codebase to Typescript. Coffeescript complicates the build, adds dependencies and makes contributing harder as it's not a popular language. 
 
 This is a huge work not suitable for a single student for GSoC
 
 Buildbot Data Module is the core of Buildbot web UI API.
 
 It has been written during the GSoC 2016. 
+
 The [API](http://docs.buildbot.net/current/developer/www-data-module.html) is well defined, and it is well suitable for a first step to convert the UI to typescript.
 
 The buildbot data module also has some design issues, which would need to be fixed as part of this conversion.
 
+For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/issues/3804).
 
-- **Skills**: Javascript, Typescript, Websocket
-- **Difficulty Level**: Intermediate
-- **Potential Mentors**: @rodrigc, @tardyp
+**Skills**: Javascript, Typescript, Websocket
+
+**Difficulty Level**: Intermediate
+
+**Potential Mentors**: Craig Rodrigues (@rodrigc at GitHub), Pierre Tardy (@tardyp at GitHub)
 
 ### Other
 
