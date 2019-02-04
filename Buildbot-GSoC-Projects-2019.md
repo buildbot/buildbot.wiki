@@ -65,7 +65,7 @@ interest in the subject area and involved technologies will be helpful!
 
 &nbsp;
 
-### Add support for running worker on weird platforms
+### Add support for running worker on non-python platforms
 
 Buildbot users often want to run tests on wide variety of platforms.
 Right now communication between master and worker is tightly integrated with Python and thus
@@ -149,6 +149,18 @@ For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/
 **Difficulty Level**: Intermediate
 
 **Potential Mentors**: Craig Rodrigues (@rodrigc at GitHub), Pierre Tardy (@tardyp at GitHub)
+
+**Expected outcomes**:
+
+- 'buildbot-data' module is implemented in typescript and implements API as defined in the data module doc. 
+- This module shall not depend on AngularJS, and use pure typescript, with minimal dependencies.
+- AngularJS stubb is available and make the typescript API available as an angularJS 'service'
+
+**Extra points**:
+
+- local caching is implemented in a generic way. 
+- Without changing the API, the data module is caching the data in the browser with indexdb.
+- for each request, a REST api and indexdb request are sent in parallel. The indexdb result is displayed first if available, and REST api results will allow to make the data more up to date. This should make the UI much faster over high latency connection.
 
 ### Other
 
