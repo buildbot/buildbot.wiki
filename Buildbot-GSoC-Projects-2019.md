@@ -128,7 +128,7 @@ The Buildbot master is bound by the performance of a single core due to being wr
 
 &nbsp;
 
-### Transition Web UI Codebase from CoffeeScript to Typescript
+### Transition Web UI's Data module from CoffeeScript to Typescript
 
 There is a large project to switch our UI Codebase to Typescript. Coffeescript complicates the build, adds dependencies and makes contributing harder as it's not a popular language. 
 
