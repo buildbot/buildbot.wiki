@@ -1,0 +1,25 @@
+This page is a collection of resources for professional support of Buildbot.
+
+If you are a consultant or contractor with a background in Buildbot, please add a section to this page with a brief description and whatever contact information is appropriate.
+
+## ​Bad Dog Consulting
+Full service CM consulting since 2000.
+
+Release Team member of SCons project.
+
+I've contributed several bugfixes to Buildbot. I've been deploying buildbot for my clients for the last 5 years.
+
+**Location**: Mountain View,CA
+
+*Working Area*: SF Bay Area (in person), or telecommute to anywhere on the planet.
+
+
+## ​Anybox
+
+Anybox is a free software service company, whose primarily focus is development and integration of business applications. We're also doing buildbot consultancy, leveraging the experience we've accumulated over the years using buildbot for our clients' projects.
+
+We've made several contributions to buildbot, in particular during the 0.9 "Nine" maturation time.
+
+We can help you migrate to Nine !
+
+**Location:** Paris, France
