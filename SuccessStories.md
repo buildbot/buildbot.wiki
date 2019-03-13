@@ -70,6 +70,7 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Cray |   | [🏠](http://www.cray.com/) | Cray Inc. uses Buildbot to build and test its Programming Environment libraries. |
  | op5 Ab |   | [🏠](http://www.op5.com) | op5 Monitor is a software product for Network monitoring and management based on the Open Source Project Nagios, and is further developed and supported by op5 AB. |
  | Imagination Technologies |   | [🏠](http://www.imgtec.com/) | The Imagination Technologies Kernel team is using buildbot, with an army of 10 workers managing nearly 200 builders, to test numerous MIPS configurations in public and internal Linux kernel git trees. |
+| CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
 |  |  |  | *Install a Buildbot today and get your name added here* |
 
 
