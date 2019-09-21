@@ -5,13 +5,15 @@ This is a list of known buildbot plugins for Buildbot 1.0.0 and beyond.
 
 ## Change Sources
 
+[buildbot-gitea](https://pypi.org/project/buildbot-gitea/) Adds support for Gitea webhooks as a change source, provides a custom Git build step with Pull Request support and a commit status reporter back to gitea.
+
 ## Schedulers
 
 ## Workers
 
 ## Steps
 
-[buildbot-UnrealEngine](https://github.com/pampersrocker/buildbot-UnrealEngine) This plugin adds steps and output formatting to build Targets inside the UnrealEngine 4.
+[buildbot-UnrealEngine](https://pypi.org/project/buildbot-UnrealEngine/) This plugin adds steps and output formatting to build Targets inside the UnrealEngine 4.
 
 ## Utilities
 
