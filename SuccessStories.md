@@ -51,15 +51,14 @@ The icons in the following table provide links to both the buildbot's web UI and
 | Yocto Project | [![BB9]](https://autobuilder.yoctoproject.org/typhoon/#/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
 | Flathub | [![BB9]](https://flathub.org/builds/) | [🏠](https://flathub.org/home) | Flathub aims to be the place to get and distribute apps for Linux. It is powered by Flatpak which allows Flathub apps to run on almost any Linux distributions |
 | CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
-| ZFS on Linux | [![BB8]](https://zfsonlinux.org/) | [🏠](ZFS on Linux) | Native ZFS port for Linux |
+| ZFS on Linux | [![BB8]](http://build.zfsonlinux.org/) | [🏠](https://zfsonlinux.org/) | Native ZFS port for Linux |
 
 ## Non public installs
 
 These are buildbot installations that are allegedly used internally by organisations.
 
-| name | UI  |🏠| comments|
-|------|-|-|---------|
-
+ | name | UI  |🏠| comments|
+ |------|-|-|---------|
  | Nunatek |   |   | Christopher Armstrong (radix) has set up a Buildbot to do web testing (using MaxQ) for one of his clients, as well as internally at Nunatak to run python unit tests. |
  | ? |   |   | 'nbm' reports that “the first-or-second-largest media company in South Africa uses buildbot”, testing PHP code. |
  | ILM |   |   | Dave Peticolas at Industrial Light & Magic is using a Buildbot internally to test “lots of python code” |
