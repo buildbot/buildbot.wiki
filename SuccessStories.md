@@ -17,7 +17,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 | name | UI |🏠| comments|
 |------|-|-|---------|
  | Buildbot | [![BB9]](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
- | Python | [![BB9]](http://www.python.org/dev/buildbot/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
+ | Python | [![BB9]](https://buildbot.python.org/all/#/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
  | WebKit | [![BB8]](http://build.webkit.org/) | [🏠](http://webkit.org/) | WebKit is an open source web browser engine that uses buildbot for continuous build and testing.  |
  | LLVM | [![BB8]](http://lab.llvm.org:8011) | [🏠](http://llvm.org/) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. |
  | XEmacs | [![BB9]](http://lidell.nu/xemacs-buildbot/) | [🏠](http://www.xemacs.org/) | XEmacs is a highly customizable open source text editor and application development system. The buildbot is used for smoke testing the beta development. |
@@ -27,13 +27,13 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Twisted | [![BB8]](http://buildbot.twistedmatrix.com/) | [🏠](http://twistedmatrix.com/) | The original publically-visible Buildbot installation runs the Twisted unit test suite. |
  | Psycle | [![BB8]](http://buildborg.retropaganda.info:8010/) | [🏠](http://psycle.sourceforge.net/wiki) | Psycle is an open source modular music creation studio, combining a music tracker interface (like FastTracker 2 or Impulse Tracker) with plugin modularity. It supports its own plugin API, the VST2 plugin standard, and a tracker style sampler playback. |
  | Zope | [![BB9]](http://docs.zope.org/zopetoolkit/process/buildbots.html) | [🏠](http://zope.org/) | The Zope project (a large and well-known application server for building web Content Management Systems and the like) is using a buildbot to track the status of Zope3. |
- | ReactOS  | [![BB8]](http://build.reactos.org) | [🏠](http://www.reactos.org/) | Aleksey Bragin has set up a buildbot for the ReactOS project, to automate the creation of installation CD images. This project is dedicated to creating a GPLed windows-compatible operating system from the ground up. |
+ | ReactOS  | [![BB9]](http://build.reactos.org) | [🏠](http://www.reactos.org/) | Aleksey Bragin has set up a buildbot for the ReactOS project, to automate the creation of installation CD images. This project is dedicated to creating a GPLed windows-compatible operating system from the ground up. |
  | NUT | [![BB8]](http://buildbot.networkupstools.org/public/nut/?bb) | [🏠](http://www.networkupstools.org/) | The Network UPS Tools project (NUT) uses Buildbot for testing Git commits. |
  | Octopus | [![BB9]](http://octopus-code.org/buildbot/#/) | [🏠](http://www.tddft.org/programs/octopus/) | Octopus (a quantum-mechanical simulator) is using a Buildbot, and that it is integrated into their Trac instance. |
  | ScummVM | [![BB8]](http://buildbot.scummvm.org/waterfall) | [🏠](http://www.scummvm.org/) | ScummVM is a re-implementation of the engines of many classic graphical adventure games such as Monkey Island or Space Quest. Buildbot is used to compile ScummVM trunk & the most current release branch for a wide variety of target systems, including Linux (Intel, 32bit and 64bit), Mac OS X (Intel and PowerPC), WindowsCE, Dreamcast, iPhone and many more. This helps us discover regressions on individual ports very quickly, and gives users access to bleeding edge test binaries. |
  | MariaDB | [![BB8]](https://buildbot.askmonty.org/buildbot/) | [🏠](http://mariadb.org/) | MariaDB is a branch/fork of the MySQL database server. Buildbot is used to test all pushes across a number of branches and platforms. Buildbot is also used to build and test binary packages for around 20 different platforms. |
  | Tahoe-LAFS | [![BB8]](http://tahoe-lafs.org/buildbot/) | [🏠](http://tahoe-lafs.org) | Tahoe-LAFS is a secure decentralized storage system. Buildbot is used to test all commits on a number of platforms, as well as to build and test binary packages. |
- | IcedTea | [![BB9]](http://builder.classpath.org/icedtea/buildbot/waterfall) | [🏠](http://icedtea.classpath.org) | A fully free Java Runtime and Development Environment. Build upon OpenJDK extended with developer, user and web browser tools. Buildbot watches all commits and has workers for quick and full builds. |
+ | IcedTea | [![BB9]](https://builder.classpath.org/buildbot/#/) | [🏠](http://icedtea.classpath.org) | A fully free Java Runtime and Development Environment. Build upon OpenJDK extended with developer, user and web browser tools. Buildbot watches all commits and has workers for quick and full builds. |
  | Evergreen | [![BB8]](http://testing.evergreen-ils.org/buildbot/waterfall) | [🏠](http://evergreen-ils.org) | The software for libraries that helps people find library materials, and helps libraries manage, catalog, and circulate those materials. Buildbot watches all commits to its OpenSRF and Evergreen repositories.  |
  | FreedroidRPG | [![BB9]](http://buildbot.freedroid.org/) | [🏠](http://www.freedroid.org/) | Open source isometric role playing game |
  | Sage | [![BB9]](http://build.sagemath.org/) | [🏠](http://www.sagemath.org) | Sage is a free open-source mathematics software system licensed under the GPL. It combines the power of many existing open-source packages into a common Python-based interface. |
@@ -45,11 +45,21 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Blender | [![BB9]](https://builder.blender.org/admin/) | [🏠](http://www.blender.org/) | Blender is a free and open-source 3D computer graphics software product used for creating animated films, visual effects, art, 3D printed models, interactive 3D applications and video games. |
  | OpenAFS | [![BB9]](http://buildbot.openafs.org:8010/) | [🏠](http://www.openafs.org/) | AFS is a distributed filesystem product, pioneered at Carnegie Mellon University and supported and developed as a product by Transarc Corporation (now IBM Pittsburgh Labs). |
  | Launchpad | [![BB8]](http://lpbuildbot.canonical.com/) | [🏠](https://launchpad.net/) | Launchpad is an open source suite of tools that help people and teams to work together on software projects. |
- | GNU Debugger (GDB) | [![BB8]](http://gdb-build.sergiodj.net/) | [🏠](https://www.gnu.org/s/gdb/) | GDB is the GNU Project Debugger |
+ | GNU Debugger (GDB) | [![BB0]](https://gdb-buildbot.osci.io/#/) | [🏠](https://www.gnu.org/s/gdb/) | GDB is the GNU Project Debugger |
 | GNU Radio | [![BB9]](https://ci.gnuradio.org/buildbot/) | [🏠](https://www.gnuradio.org) | GNU Radio is a digital signal processing framework with focus on Software Defined Radios.
 | Samsung SoC Linux | [![BB9]](http://www.krzk.eu) | [🏠](https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git/)  | Samsung Exynos SoC Linux kernel maintainer (Krzysztof Kozlowski) is using Buildbot for managing builds and boot tests of the Linux on Samsung-based boards |
 | Yocto Project | [![BB9]](https://autobuilder.yoctoproject.org/typhoon/#/) | [🏠](http://www.yoctoproject.org/) | The Yocto Project is an open source project aiming to make the lives of people building highly customized (or embedded) Linux systems easier, based on the !OpenEmbedded build system architecture |
 | Flathub | [![BB9]](https://flathub.org/builds/) | [🏠](https://flathub.org/home) | Flathub aims to be the place to get and distribute apps for Linux. It is powered by Flatpak which allows Flathub apps to run on almost any Linux distributions |
+| CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
+| ZFS on Linux | [![BB8]](https://zfsonlinux.org/) | [🏠](ZFS on Linux) | Native ZFS port for Linux |
+
+## Non public installs
+
+These are buildbot installations that are allegedly used internally by organisations.
+
+| name | UI  |🏠| comments|
+|------|-|-|---------|
+
  | Nunatek |   |   | Christopher Armstrong (radix) has set up a Buildbot to do web testing (using MaxQ) for one of his clients, as well as internally at Nunatak to run python unit tests. |
  | ? |   |   | 'nbm' reports that “the first-or-second-largest media company in South Africa uses buildbot”, testing PHP code. |
  | ILM |   |   | Dave Peticolas at Industrial Light & Magic is using a Buildbot internally to test “lots of python code” |
@@ -69,7 +79,6 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Cray |   | [🏠](http://www.cray.com/) | Cray Inc. uses Buildbot to build and test its Programming Environment libraries. |
  | op5 Ab |   | [🏠](http://www.op5.com) | op5 Monitor is a software product for Network monitoring and management based on the Open Source Project Nagios, and is further developed and supported by op5 AB. |
  | Imagination Technologies |   | [🏠](http://www.imgtec.com/) | The Imagination Technologies Kernel team is using buildbot, with an army of 10 workers managing nearly 200 builders, to test numerous MIPS configurations in public and internal Linux kernel git trees. |
-| CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
 | Gentoo Linux | | [🏠](https://wiki.gentoo.org/wiki/Project:Gkernelci) | Gentoo kernel CI is a autonomous kernel building and testing system based on buildbot specifically tailored for Gentoo. |
 | Prove & Run | | [🏠](https://www.provenrun.com) | Prove & Run uses buildbot to build, test, and internally distribute most of its products; be it Eclipse RCP plugins or its secure microkernel and its applications. |
 |  |  |  | *Install a Buildbot today and get your name added here* |
@@ -111,13 +120,11 @@ Those bots were once up and running, and are not available, we don't know if the
 | Jython | [![BB8]](http://freya.cs.uiuc.edu:8009/waterfall) | [🏠](http://www.jython.org/) | Jython uses a buildbot to run their tests on the JVM on several platforms and to make nightly builds |
 | OpenSG | [![BB8]](http://opensg.vrsource.org/trac/tracbb) | [🏠](http://opensg.vrsource.org/) | The OpenSG project ("a portable scenegraph system to create realtime graphics programs") has managed to get a buildbot waterfall display embedded inside a page of their Trac instance.. very cool. |
 | !OpenPlans | [![BB8]](http://buildbot.openplans.org) | [🏠](http://www.openplans.org) | [http://www.openplans.org The Open Planning] is building tools to connect people online to affect real world change.  They use Buildbot to test their build process of zope+plone customizations and run their tests. |
-| Gentoo Linux | [![BB8]](http://buildbot.gentooext.net) | [🏠](http://www.gentoo.org) | Markus Ullmann runs a third party project contributing to Gentoo Linux by building packages on request on different hardware architectures with help from various users. Buildbot is the core of this project. |
 | NuFW | [![BB8]](http://buildbot.inl.fr) | [🏠](http://nufw.org/) | [http://nufw.org/ NuFW], the authenticating firewall by [http://inl.fr/ INL] runs buildbot on its SVN to perform functional tests on each modification. |
 | sipXecs | [![BB8]](http://sipxecs.sipfoundry.org/build) | [🏠](http://www.sipfoundry.org) | Open Source SIP PBX for Linux uses buildbot to run unit tests and perform distribution builds on multiple Linux distributions. |
 | Kusu | [![BB8]](http://build.osgdc.org) | [🏠](http://www.osgdc.org) | Project Kusu is the open source base for the next generation of Platform Open Cluster Stack 5 (OCS). |
 | ES4 Reference Implementation | [![BB8]](http://buildbot.ecmascript.org/) | [🏠](http://www.ecmascript.org/) | ECMA-262 Edition 4 is the next-generation version of ECMAScript being developed currently by the ECMA TG1 working group. |
 | darcs | [![BB8]](http://buildbot.darcs.net) | [🏠](http://darcs.net) | darcs is a uniquely flexible revision control tool |
-| Drizzle | [![BB8]](http://drizzlebuild.42sql.com) | [🏠](https://launchpad.net/drizzle) | [http://drizzle.wikia.com Drizzle] - A Lightweight SQL Database for Cloud and Web. The Drizzle project is building a database optimized for Cloud and Net applications. It is being designed for massive concurrency on modern multi-cpu/core architecture. The code is originally derived from MySQL. |
 | PyAMF | [![BB8]](http://build.pyamf.org) | [🏠](http://pyamf.org) | [http://pyamf.org PyAMF] provides Action Message Format (AMF) support for Python that is compatible with the Flash Player. It includes integration with Python web frameworks like Django, Pylons, Twisted, and more. |
 | Parrot | [![BB8]](http://buildbot.eigenstate.net:8040/) | [🏠](http://www.parrot.org/) | Parrot is a virtual machine designed to efficiently compile and execute bytecode for dynamic languages. |
 | EDE | [![BB8]](http://build.equinox-project.org/) | [🏠](http://equinox-project.org) | EDE desktop project is running a buildbot to compile EDE and run unit tests on various OS-es and compilers. |
