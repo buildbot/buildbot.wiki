@@ -25,7 +25,7 @@ We can help you migrate to Nine !
 **Location:** Paris, France
 
 
-## Povilas Kanapickas
+## [Povilas Kanapickas](https://github.com/p12tic)
 
 I've been a core BuildBot developer for the last couple of years.
 I've [touched](https://github.com/buildbot/buildbot/graphs/contributors) pretty much every major part of BuildBot.
