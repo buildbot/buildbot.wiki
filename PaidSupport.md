@@ -23,3 +23,15 @@ We've made several contributions to buildbot, in particular during the 0.9 "Nine
 We can help you migrate to Nine !
 
 **Location:** Paris, France
+
+
+## Povilas Kanapickas
+
+I've been a core BuildBot developer for the last couple of years.
+I've [touched](https://github.com/buildbot/buildbot/graphs/contributors) pretty much every major part of BuildBot.
+
+If you want BuildBot to support an custom feature, I can implement it.
+
+**Location**: Lithuania (UTC+0200, can adapt to anywhere between UTC-0800 to UTC+0400)
+
+**Working Area**: Remote
