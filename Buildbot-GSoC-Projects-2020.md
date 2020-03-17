@@ -78,7 +78,7 @@ For more details, see [Github issue #4373](https://github.com/buildbot/buildbot/
  - The www UI allows selection of an active project. Doing that would only show builders and builds that are related to the active project.
  - The www UI allows selection of an active branch for the active project. Doing that would only show the latest builds for each builder (stretch goal).
 
-**Skills**: Python, CoffeeScript, SQL
+**Skills**: Python, JavaScript, SQL
 
 **Difficulty Level**: Intermediate
 
