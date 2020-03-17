@@ -1,8 +1,5 @@
 # Google Summer of Code 2020
 
-[Buildbot](https://buildbot.net) is inviting students to join in Buildbot's development by applying for
-[Google Summer of Code 2020](https://developers.google.com/open-source/gsoc/).
-
 ## Introduction
 
 [Buildbot](https://buildbot.net) is a continuous integration framework built with python and Twisted.
@@ -27,20 +24,6 @@ see if there are any you think you might be able to take a crack at.
 Try submitting a pull request for something and start getting the hang
 of the process and interacting with the Buildbot code base and
 [development community](https://github.com/orgs/buildbot/people).
-
-## Guidelines and Prerequisites
-
-Google provides guidelines to
-[help with writing a proposal](http://write.flossmanuals.net/gsocstudentguide/writing-a-proposal/)
-as part of their
-[GSoC Student Guide](http://write.flossmanuals.net/gsocstudentguide/what-is-google-summer-of-code/).
-It is a good idea to start on your proposal early, post a draft to the
-[buildbot irc room](http://webchat.freenode.net/?channels=%23buildbot)
-and iterate based on the feedback you receive. This will not only improve
-the quality of your proposal, but also help you find a suitable mentor.
-
-Please note that as active members of the Python community, we ask that all mentors and students working with Buildbot abide by the
-[Python Community Code of Conduct](https://www.python.org/psf/codeofconduct/).
 
 # Project Ideas
 
