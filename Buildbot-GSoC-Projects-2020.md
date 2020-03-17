@@ -108,7 +108,7 @@ The Buildbot master is bound by the performance of a single core due to being wr
 Buildbot is an open source project and as such we invite contributions from any
 interested developer. If you have an idea for an enhancement for Buildbot please
 contact one of the [developers](http://buildbot.net/contact.html) to
-discuss the possibilities for the project in GSOC19.
+discuss the possibilities for the project in GSOC20.
 
 Probably the preferred way is [IRC](http://webchat.freenode.net/?channels=%23buildbot).
 
