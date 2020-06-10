@@ -17,7 +17,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 | name | UI |🏠| comments|
 |------|-|-|---------|
  | Buildbot | [![BB9]](http://buildbot.buildbot.net/) | [🏠](http://buildbot.net/) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
- | Python | [![BB9]](https://buildbot.python.org/all/#/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has recently set up its own Buildbot. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
+ | Python | [![BB9]](https://buildbot.python.org/all/#/) | [🏠](http://www.python.org/) | Python, the language that the Buildbot is written in, has been successfully running buildbot since 2006 to test the reference interpreter (CPython) on a variety of platforms. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
  | WebKit | [![BB8]](http://build.webkit.org/) | [🏠](http://webkit.org/) | WebKit is an open source web browser engine that uses buildbot for continuous build and testing.  |
  | LLVM | [![BB8]](http://lab.llvm.org:8011) | [🏠](http://llvm.org/) | The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. |
  | XEmacs | [![BB9]](http://lidell.nu/xemacs-buildbot/) | [🏠](http://www.xemacs.org/) | XEmacs is a highly customizable open source text editor and application development system. The buildbot is used for smoke testing the beta development. |
