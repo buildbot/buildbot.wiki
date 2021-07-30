@@ -30,7 +30,7 @@ We can help you migrate to Nine !
 I've been a core BuildBot developer for the last couple of years.
 I've [touched](https://github.com/buildbot/buildbot/graphs/contributors) pretty much every major part of BuildBot.
 
-If you want BuildBot to support an custom feature, I can implement it.
+If you want BuildBot to support a custom feature, I can implement it.
 
 **Location**: Lithuania (UTC+0200, can adapt to anywhere between UTC-0800 to UTC+0400)
 
