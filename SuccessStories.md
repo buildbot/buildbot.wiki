@@ -43,6 +43,7 @@ The icons in the following table provide links to both the buildbot's web UI and
  | Blender | [![BB9]](https://builder.blender.org/admin/) | [🏠](http://www.blender.org/) | Blender is a free and open-source 3D computer graphics software product used for creating animated films, visual effects, art, 3D printed models, interactive 3D applications and video games. |
  | OpenAFS | [![BB9]](http://buildbot.openafs.org:8010/) | [🏠](http://www.openafs.org/) | AFS is a distributed filesystem product, pioneered at Carnegie Mellon University and supported and developed as a product by Transarc Corporation (now IBM Pittsburgh Labs). |
  | Launchpad | [![BB8]](http://lpbuildbot.canonical.com/) | [🏠](https://launchpad.net/) | Launchpad is an open source suite of tools that help people and teams to work together on software projects. |
+| Gentoo Linux | [![BB9]](https://gkernelci.gentoo.org) | [🏠](https://github.com/GKernelCI) | Gentoo kernel CI is a autonomous kernel building and testing system based on buildbot specifically tailored for Gentoo. |
  | GNU Debugger (GDB) | [![BB9]](https://gdb-buildbot.osci.io/#/) | [🏠](https://www.gnu.org/s/gdb/) | GDB is the GNU Project Debugger |
 | GNU Radio | [![BB9]](https://ci.gnuradio.org/buildbot/) | [🏠](https://www.gnuradio.org) | GNU Radio is a digital signal processing framework with focus on Software Defined Radios.
 | Samsung SoC Linux | [![BB9]](http://www.krzk.eu) | [🏠](https://git.kernel.org/pub/scm/linux/kernel/git/krzk/linux.git/)  | Samsung Exynos SoC Linux kernel maintainer (Krzysztof Kozlowski) is using Buildbot for managing builds and boot tests of the Linux on Samsung-based boards |
@@ -75,7 +76,6 @@ These are buildbot installations that are allegedly used internally by organisat
  | Cray |   | [🏠](http://www.cray.com/) | Cray Inc. uses Buildbot to build and test its Programming Environment libraries. |
  | op5 Ab |   | [🏠](http://www.op5.com) | op5 Monitor is a software product for Network monitoring and management based on the Open Source Project Nagios, and is further developed and supported by op5 AB. |
  | Imagination Technologies |   | [🏠](http://www.imgtec.com/) | The Imagination Technologies Kernel team is using buildbot, with an army of 10 workers managing nearly 200 builders, to test numerous MIPS configurations in public and internal Linux kernel git trees. |
-| Gentoo Linux | | [🏠](https://wiki.gentoo.org/wiki/Project:Gkernelci) | Gentoo kernel CI is a autonomous kernel building and testing system based on buildbot specifically tailored for Gentoo. |
 | Prove & Run | | [🏠](https://www.provenrun.com) | Prove & Run uses buildbot to build, test, and internally distribute most of its products; be it Eclipse RCP plugins or its secure microkernel and its applications. |
 | PLaSK | | [🏠](https://plask.app) | PLaSK (Photonic Laser Simulation Kit) is a comprehensive tool for numerical analysis of broad range of physical phenomena in photonic devices. |
 |  |  |  | *Install a Buildbot today and get your name added here* |
