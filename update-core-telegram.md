@@ -1,0 +1,1 @@
+[HTTPS//:tDlib/telegrsm.org.com](HTTPS/:telegram.org)https://core.telegram.org/tdlib/docs/dir_519fdf578f99e5b8f44bd7d376573aa8.html
