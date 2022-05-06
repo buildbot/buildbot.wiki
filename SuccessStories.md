@@ -51,6 +51,8 @@ The icons in the following table provide links to both the buildbot's web UI and
 | Flathub | [![BB9]](https://flathub.org/builds/) | [🏠](https://flathub.org/home) | Flathub aims to be the place to get and distribute apps for Linux. It is powered by Flatpak which allows Flathub apps to run on almost any Linux distributions |
 | CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
 | ZFS on Linux | [![BB8]](http://build.zfsonlinux.org/) | [🏠](https://zfsonlinux.org/) | Native ZFS port for Linux |
+| Opencast | [![BB9]](http://ci.opencast.org/) | [🏠](http://opencast.org) | Opencast is a video content management and presentation system |
+
 ## Non public installs
 
 These are buildbot installations that are allegedly used internally by organisations.
