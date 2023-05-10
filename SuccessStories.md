@@ -52,6 +52,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 | ZFS on Linux | [![BB8]](http://build.zfsonlinux.org/) | [🏠](https://zfsonlinux.org/) | Native ZFS port for Linux |
 | Opencast | [![BB9]](http://ci.opencast.org/) | [🏠](http://opencast.org) | Opencast is a video content management and presentation system |
 | LinuxCNC | [![BB9]](http://buildbot2.highlab.com/buildbot) | [🏠](https://linuxcnc.org) | LinuxCNC controls CNC machines |
+| OpenWRT | [![BB9]](https://buildbot.openwrt.org) | [🏠](https://openwrt.org) | The OpenWrt Project is a Linux operating system targeting embedded devices |
 
 ## Non public installs
 
