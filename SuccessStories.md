@@ -51,6 +51,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 | CPAchecker | [![BB9]](https://buildbot.sosy-lab.org/) | [🏠](https://cpachecker.sosy-lab.org/) | CPAchecker is a tool for configurable software verification |
 | ZFS on Linux | [![BB8]](http://build.zfsonlinux.org/) | [🏠](https://zfsonlinux.org/) | Native ZFS port for Linux |
 | Opencast | [![BB9]](http://ci.opencast.org/) | [🏠](http://opencast.org) | Opencast is a video content management and presentation system |
+| LinuxCNC | [![BB9]](http://buildbot2.highlab.com/buildbot) | [🏠](https://linuxcnc.org) | LinuxCNC controls CNC machines |
 
 ## Non public installs
 
