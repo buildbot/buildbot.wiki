@@ -4,17 +4,15 @@ There are Buildbots installed all over the world. If you've installed one, pleas
 The icons in the following table provide links to both the buildbot's web UI and each project's home page.
 
 
- | | |
- |-|-|
- | ![BB9] | link to the buildbot >0.9 main web page  |
- | ![BB8] | link to the buildbot <=0.8.13 main status page  |
- | 🏠 | link to the project's home page |
+**Legend**
+- ![BB9]: link to an installation of buildbot whose version is greater than 0.9.
+- ![BB8]: link to an installation of buildbot whose version is less than or equal to  0.8.13.
+- 🏠: link to the homepage of a project using buildbot.
 
-[BB9]: https://avatars1.githubusercontent.com/u/13008127?s=20&v=4
-[BB8]: http://trac.buildbot.net/favicon.ico
+***
 
 
-| name | UI |🏠| comments|
+| Project | Installation | Homepage | |
 |------|-|-|---------|
  | Buildbot | [![BB9]](https://buildbot.buildbot.net) | [🏠](https://buildbot.net) | The "metabuildbot" is a buildbot which runs all of the buildbot's own unit tests. |
  | Python | [![BB9]](https://buildbot.python.org/all/#/) | [🏠](https://www.python.org) | Python, the language that the Buildbot is written in, has been successfully running buildbot since 2006 to test the reference interpreter (CPython) on a variety of platforms. Guido van Rossum mentioned it in his [blog](http://www.artima.com/weblogs/viewpost.jsp?thread=143947), and again in his keynote at PyCon2006. |
@@ -138,3 +136,6 @@ Those bots were once up and running, and are not available, we don't know if the
 | wxWidgets | [![BB8]](http://buildbot.tt-solutions.com/wx/) | [🏠](http://www.wxwidgets.org) | wxWidgets cross-platform GUI toolkit runs buildbot to ensure it compiles and its unit tests run on different platforms/compilers/OS versions. |
 | Psycle | [![BB8]](http://buildborg.retropaganda.info:8010/) | [🏠](http://psycle.sourceforge.net/wiki) | Psycle is an open source modular music creation studio, combining a music tracker interface (like FastTracker 2 or Impulse Tracker) with plugin modularity. It supports its own plugin API, the VST2 plugin standard, and a tracker style sampler playback. |
  | Wireshark | [![BB8]](http://buildbot.wireshark.org/trunk/) | [🏠](http://www.wireshark.org/) | Ulf Lamping reports that the Wireshark project, a well-known packet sniffer, uses a buildbot for their cross-platform compatibility testing. (Wireshark used to be known as [Ethereal](http://www.ethereal.com/)) |
+
+[BB9]: https://avatars1.githubusercontent.com/u/13008127?s=20&v=4
+[BB8]: http://trac.buildbot.net/favicon.ico
