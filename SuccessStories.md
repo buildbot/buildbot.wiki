@@ -53,7 +53,7 @@ The icons in the following table provide links to both the buildbot's web UI and
 | OpenWRT | [![BB9]](https://buildbot.openwrt.org) | [🏠](https://openwrt.org) | The OpenWrt Project is a Linux operating system targeting embedded devices |
 | ABINIT | [![BB9]](https://buildbot.abinit.org/) | [🏠](https://www.abinit.org/) | *ABINIT* (_ab initio_ calculation) is a free software package ( Fortran95 ) for physicists, whose main program allows one to find the total energy, charge density and electronic structure of systems made of electrons and nuclei (molecules and periodic solids) within Density Functional Theory (DFT), using pseudopotentials and a planewave basis. Buildbot is used to compile, launch and analyze the automatic tests ( ~800) of ABINIT on the [*ETSF*](https://www.etsf.eu) test farm ([26 builders](https://wiki.abinit.org/doku.php?id=bb:builder)) |
 | Void Linux | [![BB9]](https://build.voidlinux.org/) | [🏠](https://voidlinux.org/) | Void Linux is a general-purpose Linux distribution. Buildbot is used to automatically build packages for the distro's users. |
-
+| LAMMPS | [![BB9]](https://ci.lammps.org/) | [🏠](https://www.lammps.org/) | *LAMMPS* is a classical molecular dynamics code with a focus on materials modeling.  Buildbot is used to compile and run the included test library on a variety of (virtual) machines and with different  configuration options on a small [CI cluster]( https://ci.lammps.org/monitor/) |
 ## Non public installs
 
 These are buildbot installations that are allegedly used internally by organisations.
